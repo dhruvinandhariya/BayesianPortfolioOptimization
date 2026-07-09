@@ -1,0 +1,32 @@
+Symbol,Company,Sector
+BEL.NS,Bharat Electronics,Defense
+COALINDIA.NS,Coal India,Mining
+CAMS.NS,Computer Age Management Services,Financial Services
+GRSE.NS,Garden Reach Shipbuilders & Engineers,Defense
+HDBFS.NS,HDB Financial Services,Financial Services
+HEROMOTOCO.NS,Hero MotoCorp,Automobile
+ATHERENERG.NS,Ather Energy,EV
+BSE.NS,BSE Ltd,Financial Infrastructure
+CDSL.NS,Central Depository Services,Financial Infrastructure
+ENGINERSIN.NS,Engineers India,Engineering
+HBLENGINE.NS,HBL Engineering,Engineering
+MAZDOCK.NS,Mazagon Dock Shipbuilders,Defense
+MOSCHIP.NS,MosChip Technologies,Semiconductors
+NETWEB.NS,Netweb Technologies India,Technology
+OLAELEC.NS,Ola Electric Mobility,EV
+ONGC.NS,Oil and Natural Gas Corporation,Energy
+SJVN.NS,SJVN,Power
+TORNTPOWER.NS,Torrent Power,Power
+VERTOZ.NS,Vertoz,Technology
+WAAREEENER.NS,Waaree Energies,Renewable Energy
+RELIANCE.NS,Reliance Industries,Energy
+TCS.NS,Tata Consultancy Services,Information Technology
+INFY.NS,Infosys,Information Technology
+HDFCBANK.NS,HDFC Bank,Banking
+ICICIBANK.NS,ICICI Bank,Banking
+SBIN.NS,State Bank of India,Banking
+LT.NS,Larsen & Toubro,Infrastructure
+BHARTIARTL.NS,Bharti Airtel,Telecommunications
+ASIANPAINT.NS,Asian Paints,Consumer Goods
+SUNPHARMA.NS,Sun Pharmaceutical,Healthcare
+^NSEI,Nifty 50,Index

@@ -1,0 +1,29 @@
+project:
+
+  name: Bayesian Portfolio Optimization
+
+  market: NSE
+
+data:
+
+  period: "5y"
+
+  interval: "1d"
+
+  auto_adjust: true
+
+paths:
+
+  raw: data/raw
+
+  interim: data/interim
+
+  processed: data/processed
+
+simulation:
+
+  monte_carlo_runs: 10000
+
+portfolio:
+
+  risk_free_rate: 0.07
